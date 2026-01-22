@@ -1,0 +1,33 @@
+<div class="table-responsive w-100 p-3 rounded-3 overflow-hidden" style="max-width: 95%;">
+    <table class="table table-striped table-hover table-borderless shadow">
+        <thead class="darker-thead">
+            <tr>
+                <th>Name</th>
+                <th>DOB</th>
+                <th>Address</th>
+                <th>Country</th>
+                <th>City</th>
+                <th>Postal</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Notes</th>
+            </tr>
+        </thead>
+        <tbody class="table-dark">
+            {{!-- for each user, fill out table data + make dataset.path for registerClickableRows --}}
+            {{#each users}}
+            <tr class="clickable-row" data-path="/update/{{this._id}}" style="cursor: pointer;">
+                <td>{{this.name}}</td>
+                <td>{{this.dob}}</td>
+                <td>{{this.address}}</td>
+                <td>{{this.country}}</td>
+                <td>{{this.city}}</td>
+                <td>{{this.postal}}</td>
+                <td>{{this.email}}</td>
+                <td>{{this.phone}}</td>
+                <td>{{this.user_notes}}</td>
+            </tr>
+            {{/each}}
+        </tbody>
+    </table>
+</div>

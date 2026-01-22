@@ -1,0 +1,60 @@
+<div class="container mt-3">
+    <h1 class="text-white">Add a New User</h1>
+    <p class="text-white">Fill the form to enter a new user to the database.</p>
+    <form class="text-white split-form" action="/add" method="POST">
+        {{!-- split form into left/right so that the field isn't too large --}}
+        <div class="form-left">
+            <div class="form-group">
+                <label>Name:</label>
+                <input placeholder="Your Name" class="form-control" type="text" name="name" required>
+            </div>
+            
+            <div class="form-group">
+                <label>Date of Birth:</label>
+                <input placeholder="Date of Birth" class="form-control" type="text" name="dob" required>
+            </div>
+
+            <div class="form-group">
+                <label>Email:</label>
+                <input placeholder="name@example.com" class="form-control" type="text" name="email" required>
+            </div>
+            
+
+            <div class="form-group">
+                <label>Phone #:</label>
+                <input placeholder="(555) 555-5555" class="form-control" type="text" name="phone" required>
+            </div>
+        </div>
+
+        <div class="form-right">
+            <div class="form-group">
+                <label>Address:</label>
+                <input placeholder="Address" class="form-control" type="text" name="address" required>
+            </div>
+            
+
+            <div class="form-group">
+                <label>Country:</label>
+                <input placeholder="Country" class="form-control" type="text" name="country" required>
+            </div>
+            
+
+            <div class="form-group">
+                <label>City:</label>
+                <input placeholder="City" class="form-control" type="text" name="city" required>
+            </div>
+
+            <div class="form-group">
+                <label>Postal Code:</label>
+                <input placeholder="Postal Code" class="form-control" type="text" name="postal" required>
+            </div>
+        </div>
+
+        <div class="form-group form-full">
+            <label>Notes:</label>
+            <textarea placeholder="What notes do you have?" class="form-control auto-resize" name="user_notes" rows="3"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary form-full">Submit</button>
+    </form>
+</div>
